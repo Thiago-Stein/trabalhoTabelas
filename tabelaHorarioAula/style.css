@@ -1,0 +1,21 @@
+table, th, td {
+  border:2px solid black;
+  border-collapse: collapse;
+  font-size: 20px;
+  padding: 20px;
+}
+
+table{
+  width: 100%;
+}
+
+.diasDaSemana{
+  background-color: rgb(255, 168, 6);
+  color: white;
+}
+
+#break{
+  background-color: rgb(255, 252, 57);
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+}
